@@ -8,7 +8,76 @@ LIKELION AI/NLP Intern · Cheonan AX AI Lead · Sangmyung Univ.
 [![Email](https://img.shields.io/badge/mungn0603@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mungn0603@gmail.com)
 [![학점플래너](https://img.shields.io/badge/%ED%95%99%EC%A0%90%ED%94%8C%EB%9E%98%EB%84%88_%EC%9A%B4%EC%98%81_%EC%A4%91-000000?style=flat-square&logo=vercel&logoColor=white)](https://grad-planner-dusky.vercel.app)
 
-AI에게는 판단만 맡기고 계산과 확인은 코드가 하도록 나눠서, 틀리지 않는 AI 서비스를 만들고 있습니다. 업무 메일 속 할 일, 사내 규정 질문, 졸업요건처럼 한 번 틀리면 곤란한 문제를 주로 다뤄 왔습니다. 그래서 개발할 때 보지 않은 시험 문제와 합격 기준을 먼저 정해 두고 성능을 재며, 점수가 나쁘면 AI에게 주는 지시문보다 채점 방식이 맞는지부터 확인합니다.
+<table>
+<tr>
+<td width="25%" valign="top"><h3>0 / 90</h3><b>할 일 메일 놓침</b><br><sub>CNE · 개발 중 보지 않은 시험 메일 200통 중 할 일 메일 90통</sub></td>
+<td width="25%" valign="top"><h3>7.8% → 0%</h3><b>틀린 답을 바로 낸 비율</b><br><sub>멋피스 · 답이 있는 질문 64건, 3단계 판단 도입 전후</sub></td>
+<td width="25%" valign="top"><h3>3,700 / 3,700</h3><b>가장 좋은 수강 계획 확인</b><br><sub>학점플래너 · 40개 학과 3,700개 사례, 졸업요건 위반 0건</sub></td>
+<td width="25%" valign="top"><h3>60.1% → 0%</h3><b>엉뚱한 물질 자료 섞임</b><br><sub>SMART_MSDS · 두 물질 조합 2,240건, 검색 → 물질 번호로 직접 조회</sub></td>
+</tr>
+</table>
+
+> **AI에게는 판단만 맡기고 계산과 검증은 코드로 묶어, 틀리지 않는 AI 서비스를 만듭니다.**
+
+## 🎓 Background
+**학력**
+
+(2022.03 ~ 2028.02) **상명대학교 천안캠퍼스 그린화학공학과 졸업예정**
+
+**수상 · 활동**
+
+(2026.09.05 ~ 2026.12.21) **상명대 혁신IR센터 상명프렌즈** · 기획, 개발 담당 · 대면 상담·설문(15명)으로 문제를 정의하고 학점 플래너 코드와 학생 사용 조사 결과를 산출물로 학교에 전달해 학교 포털에 정식 서비스 개설 건의
+
+(2026.11.28) **천안 AX 4기 개인 과제 '학점 플래너' 최우수 서비스 투표 선정**
+
+(2026.09.12 ~ 2026.11.28) **2026 천안형 글로벌 인재육성사업 AX 액션러닝 4기 6조** — LG CNS 기업 과제, AI 파트장 · 인프라(배포) · 기획 · PM
+
+(2026.10.28 ~ 2026.11.27) **멋쟁이사자처럼 로켓단 29기 인턴십 1팀** — NLP 담당, 11/12부터 PM 인수 후 NLP와 겸임
+
+(2026.11.16) **상명대 마이크로전공 간담회 학점 플래너 소개** · 우수 활동 사례로 학과 홈페이지 게시 예정
+
+(2026 1~2학기) **상명대 공과대학 멘토** · 그린화학공학과 신입생·편입생 설명회 및 교류
+
+(2026.06.23 ~ 2026.09.02) **멋쟁이사자처럼 AI 엔지니어 NLP 5기 수료** — 클라비 기업 연계 프로젝트 
+(예금보험공사 RAG 챗봇 PoC)
+
+(2025.11.17 ~ 2025.12.19) **탄소중립 실천 프로젝트 수료 및 장려상** · 팀장 (5인)
+
+(2025.11 ~ 2029.12) **충청남도 탄소중립 RISE 사업 대학생 탄소중립 서포터즈** (충남 앵커 사업단 1기)
+
+(2025.10 ~ 2026.10) **상명대 탄소중립 서포터즈 1·2기** · 서명 캠페인(약 1,500명)·교내 설명회(250명)·지역 홍보부스 운영
+
+(2025.04 ~ 2025.05) **금융감독원 온라인 금융교육 4과정 수료** (초급·중급·고급·최고급)
+
+## 🧰 Skills
+
+**AI · LLM**  
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/BGE--m3--ko-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="BGE-m3-ko"/> <img src="https://img.shields.io/badge/multilingual--e5--small-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="multilingual-e5-small"/> <img src="https://img.shields.io/badge/FAISS-4B5563?style=flat-square" alt="FAISS"/> <img src="https://img.shields.io/badge/BM25-4B5563?style=flat-square" alt="BM25"/> <img src="https://img.shields.io/badge/K--EXAONE_2.5-A50034?style=flat-square&logo=lg&logoColor=white" alt="K-EXAONE 2.5"/> <img src="https://img.shields.io/badge/Upstage_Solar-4B5563?style=flat-square" alt="Upstage Solar"/> <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API"/> <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP"/>
+
+**AI 개발 도구**  
+<img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code"/> <img src="https://img.shields.io/badge/Codex-000000?style=flat-square" alt="Codex"/> <img src="https://img.shields.io/badge/OpenRouter-6467F2?style=flat-square&logo=openrouter&logoColor=white" alt="OpenRouter"/>
+
+**Backend · DB**  
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/APScheduler-4B5563?style=flat-square" alt="APScheduler"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black" alt="Supabase"/> <img src="https://img.shields.io/badge/Microsoft_Graph-0078D4?style=flat-square" alt="Microsoft Graph"/> <img src="https://img.shields.io/badge/HiGHS-4B5563?style=flat-square" alt="HiGHS"/>
+
+**Frontend**  
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/Vite-9135FF?style=flat-square&logo=vite&logoColor=white" alt="Vite"/> <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA"/> <img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor"/>
+
+**Infra**  
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/> <img src="https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white" alt="Caddy"/> <img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white" alt="Railway"/> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+
+## 💪 Strengths
+
+<table>
+<tr>
+<td width="50%" valign="top"><b>판단과 계산의 분리</b><br><br>AI에게는 해석과 설명만 맡기고 판정·날짜 계산·우선순위는 코드가 정해, 같은 입력에는 늘 같은 결론이 나오게 만듭니다.<br><br><sub>→ CNE · SMART_MSDS</sub></td>
+<td width="50%" valign="top"><b>측정 전에 기준을 정하는 평가</b><br><br>개발에 쓰지 않은 시험 문제와 합격 기준을 측정 전에 정해 결과를 보고 기준을 바꾸는 일을 막고, 실험하고 버린 이유까지 기록으로 남깁니다.<br><br><sub>→ 멋피스 · CNE</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>사용자 조사에서 시작해 운영으로 검증</b><br><br>설문으로 가장 큰 문제를 고르고, 배포 뒤 사용 조사와 오류 신고를 코드와 데이터에 계속 반영합니다.<br><br><sub>→ 학점플래너</sub></td>
+<td width="50%" valign="top"><b>기록으로 이어지는 프로젝트 관리</b><br><br>할 일은 GitHub 이슈·프로젝트 보드·마일스톤으로 코드와 함께 관리하고, 회의록·결정·데일리 로그는 노션 문서 허브에 모아 누가 무엇을 왜 했는지 언제든 찾을 수 있게 합니다.<br><br><sub>→ 멋피스 · CNE</sub></td>
+</tr>
+</table>
 
 ## 📌 Projects
 
@@ -117,50 +186,3 @@ LG CNS 팀장 인터뷰에서 하루 100~200통의 업무 메일 속 회신·자
 | 질문을 담당 업무별로 나누는 분류 모델의 학습 자료를 만들고 학습 | 학습 자료 **1,700건**, 팀 발표 **2회** |
 
 [프로젝트 기록](https://github.com/mungn0603-code/4MATION_archive)
-
-## 🎓 Background
-**학력**
-
-(2022.03 ~ 2028.02) **상명대학교 천안캠퍼스 그린화학공학과 졸업예정**
-
-**수상 · 활동**
-
-(2026.09.05 ~ 2026.12.21) **상명대 혁신IR센터 상명프렌즈** · 기획, 개발 담당 · 대면 상담·설문(15명)으로 문제를 정의하고 학점 플래너 코드와 학생 사용 조사 결과를 산출물로 학교에 전달해 학교 포털에 정식 서비스 개설 건의
-
-(2026.11.28) **천안 AX 4기 개인 과제 '학점 플래너' 최우수 서비스 투표 선정**
-
-(2026.09.12 ~ 2026.11.28) **2026 천안형 글로벌 인재육성사업 AX 액션러닝 4기 6조** — LG CNS 기업 과제, AI 파트장 · 인프라(배포) · 기획 · PM
-
-(2026.10.28 ~ 2026.11.27) **멋쟁이사자처럼 로켓단 29기 인턴십 1팀** — NLP 담당, 11/12부터 PM 인수 후 NLP와 겸임
-
-(2026.11.16) **상명대 마이크로전공 간담회 학점 플래너 소개** · 우수 활동 사례로 학과 홈페이지 게시 예정
-
-(2026 1~2학기) **상명대 공과대학 멘토** · 그린화학공학과 신입생·편입생 설명회 및 교류
-
-(2026.06.23 ~ 2026.09.02) **멋쟁이사자처럼 AI 엔지니어 NLP 5기 수료** — 클라비 기업 연계 프로젝트 
-(예금보험공사 RAG 챗봇 PoC)
-
-(2025.11.17 ~ 2025.12.19) **탄소중립 실천 프로젝트 수료 및 장려상** · 팀장 (5인)
-
-(2025.11 ~ 2029.12) **충청남도 탄소중립 RISE 사업 대학생 탄소중립 서포터즈** (충남 앵커 사업단 1기)
-
-(2025.10 ~ 2026.10) **상명대 탄소중립 서포터즈 1·2기** · 서명 캠페인(약 1,500명)·교내 설명회(250명)·지역 홍보부스 운영
-
-(2025.04 ~ 2025.05) **금융감독원 온라인 금융교육 4과정 수료** (초급·중급·고급·최고급)
-
-### Toolbox
-
-**AI · LLM**  
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/BGE--m3--ko-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="BGE-m3-ko"/> <img src="https://img.shields.io/badge/multilingual--e5--small-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="multilingual-e5-small"/> <img src="https://img.shields.io/badge/FAISS-4B5563?style=flat-square" alt="FAISS"/> <img src="https://img.shields.io/badge/BM25-4B5563?style=flat-square" alt="BM25"/> <img src="https://img.shields.io/badge/K--EXAONE_2.5-A50034?style=flat-square&logo=lg&logoColor=white" alt="K-EXAONE 2.5"/> <img src="https://img.shields.io/badge/Upstage_Solar-4B5563?style=flat-square" alt="Upstage Solar"/> <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API"/> <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP"/>
-
-**AI 개발 도구**  
-<img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code"/> <img src="https://img.shields.io/badge/Codex-000000?style=flat-square" alt="Codex"/> <img src="https://img.shields.io/badge/OpenRouter-6467F2?style=flat-square&logo=openrouter&logoColor=white" alt="OpenRouter"/>
-
-**Backend · DB**  
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/APScheduler-4B5563?style=flat-square" alt="APScheduler"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black" alt="Supabase"/> <img src="https://img.shields.io/badge/Microsoft_Graph-0078D4?style=flat-square" alt="Microsoft Graph"/> <img src="https://img.shields.io/badge/HiGHS-4B5563?style=flat-square" alt="HiGHS"/>
-
-**Frontend**  
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/Vite-9135FF?style=flat-square&logo=vite&logoColor=white" alt="Vite"/> <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA"/> <img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor"/>
-
-**Infra**  
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/> <img src="https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white" alt="Caddy"/> <img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white" alt="Railway"/> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
