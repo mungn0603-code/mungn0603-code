@@ -1,6 +1,6 @@
 # 문규남 · Gyunam Moon
 
-**AI·SW Engineer** — LLM services, RAG & evaluation design
+**AI product Engineer** — LLM services, RAG & evaluation design
 
 LIKELION AI/NLP Intern · Cheonan AX AI Lead · Sangmyung Univ.
 
