@@ -21,11 +21,11 @@
 
 | 프로젝트 | 내용 | 역할 | 링크 |
 | --- | --- | --- | --- |
-| **CNE** | 메일 속 할 일을 AI로 체크하는 업무 관리 포털 · LG CNS 기업 과제 | AI 파트장 · 배포 · PM (5인) | [코드](https://github.com/dlwodns/Teamproject_6) |
+| **CNE** | 메일 속 할 일을 AI로 체크하는 업무 관리 포털 · LG CNS 기업 과제 | AI 파트장 · 배포 · PM (5인) | [코드](https://github.com/mungn0603-code/CNE) · [팀 원본](https://github.com/dlwodns/Teamproject_6) · [데모](https://mungn0603-code.github.io/cne-demo/) |
 | **학점 플래너** | 학교 포털 기반 졸업요건 판정 · 수강 계획, 운영 중 | 1인 기획 · 개발 · 운영 | [서비스](https://grad-planner-dusky.vercel.app) · [코드](https://github.com/mungn0603-code/grad-planner-smu) |
+| **멋피스** | 사내 업무 포털 질문 응답 검색 · 멋사 로켓단 인턴십 | Python NLP 검색 전담 · PM 겸임 (4인) | [코드](https://github.com/mungn0603-code/automation-portal) |
+| **CLI Orchestra** | 구독형 AI CLI 멀티 에이전트 오케스트레이션 · Plan Gate · MCP 메모리 | 1인 설계 · 개발 | [코드](https://github.com/mungn0603-code/cli-orchestra) |
 | **SMART_MSDS** | 화학물질 혼재보관 판정 + MSDS 원문 근거 보고서 | 1인 기획 · 개발 | [코드](https://github.com/mungn0603-code/SMART_MSDS) |
-| **멋피스** | 사내 업무 포털 질문 응답 검색 · 멋사 로켓단 인턴십 | NLP → PM 겸임 (4인) | [코드](https://github.com/mungn0603-code/automation-portal) |
-| **4MATION** | 예금보험공사 공개 자료 RAG 챗봇 PoC | 평가 데이터 · 검색 평가 (4인) | [코드](https://github.com/mungn0603-code/4MATION_archive) |
 
 문제 · 해결 · 결과는 [포트폴리오](https://app.notion.com/p/AI-42696468799a80d88616ff09d1540b17)와 각 저장소 README에 있습니다.
 
@@ -33,7 +33,7 @@
 
 | 영역 | 기술 |
 | --- | --- |
-| AI · LLM | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![BGE-m3-ko](https://img.shields.io/badge/BGE--m3--ko-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![FAISS](https://img.shields.io/badge/FAISS-4B5563?style=flat-square) ![BM25](https://img.shields.io/badge/BM25-4B5563?style=flat-square) ![K-EXAONE 2.5](https://img.shields.io/badge/K--EXAONE_2.5-A50034?style=flat-square&logo=lg&logoColor=white) ![Upstage Solar](https://img.shields.io/badge/Upstage_Solar-4B5563?style=flat-square) ![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white) |
+| AI · LLM | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![BGE-m3-ko](https://img.shields.io/badge/BGE--m3--ko-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![FAISS](https://img.shields.io/badge/FAISS-4B5563?style=flat-square) ![BM25](https://img.shields.io/badge/BM25-4B5563?style=flat-square) ![K-EXAONE 2.5](https://img.shields.io/badge/K--EXAONE_2.5-A50034?style=flat-square&logo=lg&logoColor=white) ![Upstage Solar](https://img.shields.io/badge/Upstage_Solar-4B5563?style=flat-square) ![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white) |
 | Backend | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black) ![Microsoft Graph](https://img.shields.io/badge/Microsoft_Graph-0078D4?style=flat-square) ![HiGHS](https://img.shields.io/badge/HiGHS-4B5563?style=flat-square) |
 | Frontend | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-9135FF?style=flat-square&logo=vite&logoColor=white) ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white) ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white) |
 | Infra · Tools | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white) |
